@@ -112,6 +112,11 @@ Personal projects, each with its own README. Descriptions are taken from the rep
 
 | Repository | What it is | Stack |
 |---|---|---|
+| **[Studiolo](https://github.com/pdz1804/studiolo)** · [website](https://pdz1804.github.io/studiolo/) | Local-first study app for Windows: capture what you read, approve the notes, recall them later, and plan on a board beside your own AI agents. Any coding agent can connect over MCP, and its changes wait for approval | Python · React · MCP |
+| **[pdz-harness](https://github.com/pdz1804/pdz-harness)** | 15 skills, 3 agents (lead, worker, reviewer) and checking scripts that take coding work from a spec to a tested release; a merge gate blocks unresolved work | Claude Code · Codex · Node.js |
+| **[TaskTalk](https://github.com/pdz1804/tasktalk)** | A to-do list you can click or talk to. The assistant works through six typed tools, shows a receipt for every change and asks before it deletes anything | TypeScript · React · Hono · SQLite |
+| **[Cơm Ơi!](https://github.com/pdz1804/com-oi)** · [play](https://pdz1804.github.io/com-oi/) | A 3D browser game that teaches Vietnamese dishes from professional recipes; every mistake costs points and tells you why | TypeScript · three.js |
+| **[Vườn Chung](https://github.com/pdz1804/vuon-chung)** · [play](https://vuon-chung.web.app) | A cozy low-poly 3D garden for two that keeps growing in real time while you are away | TypeScript · three.js |
 | **[Tech News Mystery](https://github.com/pdz1804/tech-new-mystery)** | Full-stack AI tech-news workspace: Crawl4AI / NewsAPI / Tavily ingestion, Qdrant semantic search, topic clusters on a PCA embedding map, a streamed chat agent and a voice agent (ElevenLabs STT/TTS over LiveKit with talk-over interruption); LangGraph on AWS Bedrock AgentCore, Celery workers, Terraform on AWS with GitHub Actions CI/CD | FastAPI · Next.js · LangGraph · Qdrant · Terraform |
 | **[StreamSight](https://github.com/pdz1804/streamsight)** | Real-time object detection and multi-object tracking on a 4 GB laptop GPU, with a WebSocket streaming console, a quantisation pipeline and an accuracy-throughput frontier | YOLO11n · ByteTrack · Python |
 | **[EvalForge](https://github.com/pdz1804/evalforge)** | Eval-first agentic RAG over the ML-arXiv literature: hybrid retrieval, grounded source-cited streaming answers, RAGAS quality gates that block regressions in CI | pgvector · BM25 · Redis · Next.js |
@@ -128,15 +133,17 @@ Personal projects, each with its own README. Descriptions are taken from the rep
 
 <div align="center">
 
-<img alt="core stack" src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,fastapi,postgres,redis,mongodb,docker,kubernetes,terraform,aws,azure,gcp,react,tailwind,typescript,git,githubactions,linux,nginx&perline=11" />
+<img alt="core stack" src="https://skillicons.dev/icons?i=python,typescript,pytorch,tensorflow,sklearn,fastapi,nodejs,react,nextjs,threejs,tailwind,postgres,redis,mongodb,sqlite,docker,kubernetes,terraform,aws,azure,gcp,githubactions&perline=11" />
 
 </div>
 
-**LLM & Agents** &nbsp;— LangGraph · LangChain · AWS Strands · MCP (Model Context Protocol) · RAG & hybrid retrieval · Agent evaluation / LLM-as-a-Judge · OpenAI API · Google Gemini · Docling · ColPali
+**LLM & Agents** &nbsp;— LangGraph · LangChain · AWS Strands · Pydantic AI · MCP (Model Context Protocol) · Agent skills & harnesses (Claude Code, Codex) · RAG & hybrid retrieval · Agent evaluation / LLM-as-a-Judge · OpenAI API · Google Gemini · Docling · ColPali
 
 **ML & Data** &nbsp;— Hugging Face Transformers · Sentence-Transformers · PEFT / LoRA · spaCy · NLTK · Gensim · XGBoost · NumPy · Pandas · Polars
 
-**Platform & Ops** &nbsp;— Temporal · Argo CD (GitOps) · Qdrant / ChromaDB / OpenSearch · OpenTelemetry · Prometheus · Sentry · Arize Phoenix · SonarQube · Backstage · Playwright
+**Web & 3D** &nbsp;— React · Next.js · TypeScript · Node.js · Tailwind CSS · three.js · Vite
+
+**Platform & Ops** &nbsp;— Google Cloud Run · Temporal · Argo CD (GitOps) · Qdrant / ChromaDB / OpenSearch · OpenTelemetry · Prometheus · Sentry · Arize Phoenix · SonarQube · Backstage · Playwright
 
 <details>
 <summary><b>Full breakdown — proficiency &amp; years</b></summary>
@@ -145,12 +152,12 @@ Personal projects, each with its own README. Descriptions are taken from the rep
 |---|---|
 | **Languages** | Python (advanced, 4y) · JavaScript / TypeScript (2y) · C / C++ (2y) · SQL (2y) · R (1y) |
 | **ML & DL** | PyTorch · TensorFlow / Keras · Scikit-learn · XGBoost · Hugging Face Transformers (Datasets, Accelerate, Evaluate) · Sentence-Transformers · PEFT / LoRA & adapter fine-tuning · spaCy · NLTK · Gensim · Word2Vec · FastText |
-| **LLM & Agents** | LangChain · LangGraph · AWS Strands · MCP · RAG systems · Agent evaluation / LLM-as-a-Judge · OpenAI API/SDK · Google Gemini · Docling · ColPali |
+| **LLM & Agents** | LangChain · LangGraph · AWS Strands · Pydantic AI · MCP · Claude Code & Codex skills · RAG systems · Agent evaluation / LLM-as-a-Judge · OpenAI API/SDK · Google Gemini · Docling · ColPali |
 | **Data & Analytics** | NumPy · Pandas · Polars · Matplotlib · Seaborn · SciPy · Weights & Biases |
-| **Databases** | PostgreSQL · MySQL · MongoDB · Azure Cosmos DB · Redis · Temporal · Vector DBs — Qdrant, ChromaDB, OpenSearch Serverless |
-| **Cloud & DevOps** | AWS — Bedrock AgentCore / KnowledgeBase / Guardrails, EC2, S3, ECS, ECR, Lambda, CodeBuild, CloudWatch · Azure — AI Search, Cosmos DB, OpenAI, Blob Storage · Google Cloud — Cloud SQL, GKE, Artifact Registry, Cloud Storage · Docker · Kubernetes · Terraform · Argo CD · CI/CD · OAuth 2.0 / RBAC |
+| **Databases** | PostgreSQL · MySQL · MongoDB · Azure Cosmos DB · Firestore · SQLite · Redis · Temporal · Vector DBs — Qdrant, ChromaDB, OpenSearch Serverless |
+| **Cloud & DevOps** | AWS — Bedrock AgentCore / KnowledgeBase / Guardrails, EC2, S3, ECS, ECR, Lambda, CodeBuild, CloudWatch · Azure — AI Search, Cosmos DB, OpenAI, Blob Storage · Google Cloud — Cloud Run, Cloud SQL, GKE, Firestore, Artifact Registry, Cloud Storage · Docker · Kubernetes · Terraform · Argo CD · CI/CD · OAuth 2.0 / RBAC |
 | **Observability & Quality** | OpenTelemetry · Prometheus · Sentry · Arize Phoenix · SonarQube · Backstage · Playwright / Selenium |
-| **Backend & Frontend** | FastAPI · Pydantic · SQLAlchemy · Alembic · ReactJS · TypeScript · Tailwind CSS · Streamlit · Linux / Nginx |
+| **Backend & Frontend** | FastAPI · Pydantic · SQLAlchemy · Alembic · ReactJS · Next.js · TypeScript · Node.js · three.js · Tailwind CSS · Streamlit · Linux / Nginx |
 | **Practices** | Architectural boundaries & decision records · default-deny permission modelling · forward-only migrations · staged releases · layered testing (unit → integration → e2e → agent-behaviour evals) · technical-specification writing · code review |
 
 </details>
@@ -159,22 +166,28 @@ Personal projects, each with its own README. Descriptions are taken from the rep
 
 ## 📜 &nbsp;Certifications
 
-- **Anthropic** — *Model Context Protocol: Advanced Topics*, AI Fluency Framework & Foundations, Claude with Vertex AI (May 2026) · Introduction to Subagents, Claude 101 (Apr 2026)
-- **Google** — AI Specialization, AI Fundamentals & 3 more (Feb 2026) · Prompting Essentials & 2 more (Jun 2026) · Foundations of Data Science (May 2026) · Gemini Certified University Student (Dec 2025)
-- **DeepLearning.AI** — AI Agents in LangGraph · Functions, Tools & Agents with LangChain · LangChain for LLM App Development · Build AI Apps with MCP Server &nbsp;(+5)
-- **Hugging Face** — AI Agents Fundamentals (Jun 2025) &nbsp;·&nbsp; **DataCamp** — AI Engineer for Data Scientists Associate (Sep 2025)
+- 🏅 &nbsp;**Claude Certified Architect, Foundations** — Anthropic &nbsp;·&nbsp; `Dec 2026`
+- 🏅 &nbsp;**Claude Certified Developer, Foundations** — Anthropic &nbsp;·&nbsp; `Dec 2026`
+- **Anthropic** — Model Context Protocol: Advanced Topics · Claude with Google Cloud's Vertex AI · AI Fluency: Framework & Foundations (May 2026) &nbsp;(+3)
+- **Google** — Prompting Essentials (Jun 2026) · Foundations of Data Science (May 2026) · Google AI Specialization (Feb 2026) &nbsp;(+7)
+- **DataCamp** — AI Engineer for Data Scientists Associate (Sep 2025) &nbsp;·&nbsp; **Hugging Face** — AI Agents Fundamentals (Jun 2025)
+- **DeepLearning.AI** — AI Agents in LangGraph · Build AI Apps with MCP Server · Knowledge Graphs for AI Agents (2025) &nbsp;(+6)
 
 <details>
-<summary><b>Google Cloud &amp; the full list</b></summary>
+<summary><b>All 39 certifications</b></summary>
 
-- **Google Cloud** — Intermediate ML: TensorFlow on Google Cloud · Responsible AI for Developers · Inspect Rich Documents with Gemini Multimodality & Multimodal RAG · Develop Gen AI Apps with Gemini and Streamlit · Prompt Design in Vertex AI · Automate Data Capture at Scale with Document AI · Gemini for Data Scientists and Analysts
-- **DeepLearning.AI (full)** — AI Agents in LangGraph · Functions, Tools and Agents with LangChain · LangChain for LLM Application Development · LangChain: Chat with Your Data · Build AI Apps with MCP Server · Knowledge Graphs for AI Agents · ChatGPT Prompt Engineering for Developers · Reasoning with o1 · Prompt Engineering with Llama 2 & 3
-- **AWS** — Cloud Technology and Services Concepts · AWS Concepts
-- **Microsoft** — Office Specialist: Excel, Word, PowerPoint
-
-→ &nbsp;All credentials on [LinkedIn](https://www.linkedin.com/in/quangphunguyen/details/certifications/).
+- **Anthropic (8)** — Claude Certified Architect, Foundations · Claude Certified Developer, Foundations (Dec 2026) · Model Context Protocol: Advanced Topics · AI Fluency: Framework & Foundations · Claude with Google Cloud's Vertex AI · AI Fluency for Small Businesses (May 2026) · Introduction to Subagents · Claude 101 (Apr 2026)
+- **Google (10)** — Prompting Essentials · Use AI as a Creative or Expert Partner · Design Prompts for Everyday Work Tasks (Jun 2026) · Foundations of Data Science (May 2026) · Google AI Specialization · AI Fundamentals · AI for Data Analysis · AI for App Building · AI for Research and Insights (Feb 2026) · Gemini Certified University Student (Dec 2025)
+- **Google Cloud (7)** — Inspect Rich Documents with Gemini Multimodality & Multimodal RAG · Develop Gen AI Apps with Gemini and Streamlit · Prompt Design in Vertex AI · Automate Data Capture at Scale with Document AI · Gemini for Data Scientists and Analysts · Responsible AI for Developers: Privacy & Safety · Intermediate ML: TensorFlow on Google Cloud (2025)
+- **DeepLearning.AI (9)** — Build AI Apps with MCP Server · Knowledge Graphs for AI Agents: API Discovery · AI Agents in LangGraph · Functions, Tools and Agents with LangChain · LangChain for LLM Application Development · LangChain: Chat with Your Data · Reasoning with o1 · ChatGPT Prompt Engineering for Developers · Prompt Engineering with Llama 2 & 3 (2025)
+- **DataCamp (1)** — AI Engineer for Data Scientists Associate (Sep 2025)
+- **Hugging Face (1)** — AI Agents Fundamentals (Jun 2025)
+- **AWS (2)** — Cloud Technology and Services Concepts · AWS Concepts (2025)
+- **Microsoft (1)** — Office Specialist: Excel, Word & PowerPoint (2016 and 2022)
 
 </details>
+
+→ &nbsp;See them on [my portfolio](https://nguyenquangphu.online/certifications) or [LinkedIn](https://www.linkedin.com/in/quangphunguyen/details/certifications/).
 
 ---
 
