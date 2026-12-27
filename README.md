@@ -1,5 +1,5 @@
 <!-- ═══════════════════════════════  HEADER  ══════════════════════════════ -->
-<a href="https://pdz1804.github.io">
+<a href="https://nguyenquangphu.online">
   <img width="100%" alt="Nguyen Quang Phu — AI Engineer" src="https://capsule-render.vercel.app/api?type=waving&color=0:0284c7,100:34d399&height=210&section=header&text=Nguyen%20Quang%20Phu&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=AI%20Engineer%20%C2%B7%20Agentic%20AI%20%C2%B7%20LLMs%20%C2%B7%20RAG&descSize=18&descAlignY=58&animation=fadeIn" />
 </a>
 
@@ -11,7 +11,7 @@
 
 <br/>
 
-<a href="https://pdz1804.github.io"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-pdz1804.github.io-0284c7?style=for-the-badge&logo=firefox&logoColor=white"></a>
+<a href="https://nguyenquangphu.online"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-nguyenquangphu.online-0284c7?style=for-the-badge&logo=firefox&logoColor=white"></a>
 <a href="https://pdz1804.github.io/assets/cv/Nguyen_Quang_Phu_CV.pdf"><img alt="Resume" src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-PDF-34d399?style=for-the-badge&logo=readdotcv&logoColor=white"></a>
 <a href="https://www.linkedin.com/in/quangphunguyen/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-quangphunguyen-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
 <a href="mailto:quangphunguyen1804@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-quangphunguyen1804-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
@@ -33,7 +33,17 @@ I operate services through a modern **observability** stack (structured logging,
 - 🎓 &nbsp;**B.Sc. Computer Science — Applied Artificial Intelligence**, HCMUT (VNU-HCM) · graduated **Excellent**, GPA **3.8 / 4.0**
 - 🌏 &nbsp;Vietnamese (native) · English — Professional Working Proficiency (**IELTS 6.5**)
 - 🧭 &nbsp;Full-stack across **FastAPI** backends and **React / TypeScript** portals, deployed on **AWS, Azure and Google Cloud**
-- 🌐 &nbsp;Full detail, live demos and every project → **[https://nguyenquangphu.online/](https://nguyenquangphu.online/)**
+- 🌐 &nbsp;Full detail and every project → **[nguyenquangphu.online](https://nguyenquangphu.online)**
+
+---
+
+## 🏢 &nbsp;My portfolio: [nguyenquangphu.online](https://nguyenquangphu.online)
+
+- 💬 &nbsp;**[Ask my agents about me](https://nguyenquangphu.online/ask)**: a small team of AI agents answers from my portfolio and cites its sources. You can watch every tool call live, with the time, tokens and estimated cost of each answer.
+- 🎨 &nbsp;**Three designs, one icon**: a 3D building you can explore, a question-first page and a classic layout.
+- 📂 &nbsp;Jump to [Projects](https://nguyenquangphu.online/projects) · [Experience](https://nguyenquangphu.online/experience) · [Honors](https://nguyenquangphu.online/honors) · [Certifications](https://nguyenquangphu.online/certifications)
+
+<sub>Built with Next.js, three.js, FastAPI and Pydantic AI, on Google Cloud Run.</sub>
 
 ---
 
@@ -48,7 +58,7 @@ I operate services through a modern **observability** stack (structured logging,
 ## 🏆 &nbsp;Honors
 
 - **Top 10 outstanding projects, AI Riser Vietnam 2026** (Google for Developers · #BuildwithGoogleAI) &nbsp;·&nbsp; `Oct 2026`
-  For **[Sách Của Em](https://sach-cua-em.ai.studio)** — a teacher studio that turns photos of textbook pages into printable, curriculum-cited lessons for Vietnamese primary-school teachers. Presented live at the Demo Day (GEM Center, HCMC) · ranked **4th of 10** in the audience-favourite poll (26% of the vote) · [photos & certificate](https://pdz1804.github.io/#honors).
+  For **[Sách Của Em](https://sach-cua-em.ai.studio)** — a teacher studio that turns photos of textbook pages into printable, curriculum-cited lessons for Vietnamese primary-school teachers. Presented live at the Demo Day (GEM Center, HCMC) · ranked **4th of 10** in the audience-favourite poll (26% of the vote) · [photos & certificate](https://nguyenquangphu.online/honors).
 - **AI1 Young Talent**, Level 3 (FPT Software) &nbsp;·&nbsp; `Sep 2026`
 - **"Best Team" award**, FPT Americas (ST25) &nbsp;·&nbsp; `2025`
 
@@ -187,7 +197,7 @@ Personal projects, each with its own README. Descriptions are taken from the rep
 
 <div align="center">
 
-<a href="https://pdz1804.github.io"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-0284c7?style=for-the-badge&logo=firefox&logoColor=white"></a>
+<a href="https://nguyenquangphu.online"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-0284c7?style=for-the-badge&logo=firefox&logoColor=white"></a>
 <a href="https://www.linkedin.com/in/quangphunguyen/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
 <a href="https://www.kaggle.com/zphudzz"><img alt="Kaggle" src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white"></a>
 <a href="mailto:quangphunguyen1804@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
