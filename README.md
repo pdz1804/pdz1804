@@ -33,7 +33,7 @@ I operate services through a modern **observability** stack (structured logging,
 - 🎓 &nbsp;**B.Sc. Computer Science — Applied Artificial Intelligence**, HCMUT (VNU-HCM) · graduated **Excellent**, GPA **3.8 / 4.0**
 - 🌏 &nbsp;Vietnamese (native) · English — Professional Working Proficiency (**IELTS 6.5**)
 - 🧭 &nbsp;Full-stack across **FastAPI** backends and **React / TypeScript** portals, deployed on **AWS, Azure and Google Cloud**
-- 🌐 &nbsp;Full detail, live demos and every project → **[pdz1804.github.io](https://pdz1804.github.io)**
+- 🌐 &nbsp;Full detail, live demos and every project → **[https://nguyenquangphu.online/](https://nguyenquangphu.online/)**
 
 ---
 
